@@ -1,0 +1,17 @@
+{
+  "name": "the-only-skill",
+  "version": "0.1.0",
+  "description": "The only skill you need.",
+  "author": {
+    "name": "frde4c"
+  },
+  "homepage": "https://github.com/frde4c/the-only-skill",
+  "repository": "https://github.com/frde4c/the-only-skill",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "taste",
+    "intent"
+  ],
+  "icon": "./assets/icon.png"
+}

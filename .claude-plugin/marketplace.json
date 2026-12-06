@@ -1,0 +1,14 @@
+{
+  "name": "the-only-skill",
+  "owner": { "name": "frde4c" },
+  "metadata": { "description": "The only skill you need.", "version": "0.1.0" },
+  "plugins": [
+    {
+      "name": "the-only-skill",
+      "source": "./",
+      "description": "The only skill you need.",
+      "version": "0.1.0",
+      "license": "MIT"
+    }
+  ]
+}

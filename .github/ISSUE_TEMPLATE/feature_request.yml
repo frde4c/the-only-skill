@@ -1,0 +1,11 @@
+name: Feature request
+description: Ask for something this skill should do.
+labels: ["wontfix"]
+body:
+  - type: textarea
+    id: want
+    attributes:
+      label: So what do you want?
+      description: Write it here. Then copy it into your own SKILL.md, because that is the feature.
+    validations:
+      required: true
